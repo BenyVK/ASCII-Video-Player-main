@@ -9,5 +9,7 @@ Warning: This code is implemented on Windows system and Windows 11. Please note 
 ```python cmd
 pip install opencv-python numpy
 ```
-
+```python
+python ascii system videoVK.py
+```
 Create By <a href="https://gharri.ir/" target="_blank">Gharri Web</a>
