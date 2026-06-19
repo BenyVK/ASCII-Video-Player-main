@@ -80,9 +80,3 @@ ASCII-Video-Player/
 ## 👤 Author
 
 Made with ❤️ by [Gharri Web](https://gharri.ir/)
-
----
-
-## 📄 License
-
-This project is open source. Feel free to use and modify it.
