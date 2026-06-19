@@ -70,8 +70,7 @@ python ascii_system_videoVK.py
 ASCII-Video-Player/
 │
 ├── ascii_system_videoVK.py   # Main script
-├── README.md                 # Project documentation
-└── requirements.txt          # (optional) dependency list
+└── README.md                 # Project documentation
 ```
 
 ---
